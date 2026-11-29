@@ -14,6 +14,6 @@ Component: Push Button | Arduino Pin: Pin 3 | Connection Details: One terminal -
 Component: Red LED | ESP32 Pin: GPIO 18 | Connection Details: GPIO 18 -> Current-limiting resistor (220 to 330 ohms) -> LED Anode (+); LED Cathode (-) -> GND
 Component: Push Button | ESP32 Pin: GPIO 19 | Connection Details: One terminal -> GPIO 19 (INPUT_PULLUP); opposite terminal -> GND
 
-Repository Contents
-arduino & ESP code
+Repository Contents:
+arduino & ESP code, arduino & ESP circuit screenshots, 
 demo.mp4- Video demonstration showing the circuit working.
